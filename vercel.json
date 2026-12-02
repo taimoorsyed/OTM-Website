@@ -120,37 +120,37 @@
     },
     {
       "source": "/video-production",
-      "destination": "/services#video-photo",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/photography",
-      "destination": "/services#video-photo",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/branding",
-      "destination": "/services#branding-design",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/social-media",
-      "destination": "/services#digital-marketing",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/digital-marketing",
-      "destination": "/services#digital-marketing",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/strategy",
-      "destination": "/services#strategy",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/seo",
-      "destination": "/services#digital-marketing",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -209,8 +209,13 @@
       "permanent": true
     },
     {
+      "source": "/services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/services/:path*",
-      "destination": "/services",
+      "destination": "/",
       "permanent": true
     },
     {

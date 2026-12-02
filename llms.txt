@@ -12,12 +12,8 @@ Overtime Marketing (OTM) is a productized campaign marketing agency founded by T
 - Rebrand Campaign — from $4,999 CAD
 - Growth Campaign — from $7,499 CAD
 
-## Services
-Video & Photo Production, Digital Marketing, Branding & Design, Strategy — see /services
-
 ## Key Pages
 - Homepage: https://www.overtimemarketing.ca/
-- Services: https://www.overtimemarketing.ca/services
 - About: https://www.overtimemarketing.ca/about
 - Reviews: https://www.overtimemarketing.ca/reviews
 - FAQs: https://www.overtimemarketing.ca/faqs
